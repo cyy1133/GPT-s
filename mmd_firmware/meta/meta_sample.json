@@ -1,0 +1,12 @@
+{
+  "id": "CARD_SAMPLE",
+  "title": "Sample Demo Card",
+  "sequence": [
+    {
+      "audio": "audio/a01.ogg",
+      "motion": "motion_sample.csv",
+      "duration": 5.0
+    }
+  ],
+  "offline_ok": true
+}
