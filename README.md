@@ -79,4 +79,5 @@ This reference implementation is a **starting point**.  It lacks robust error ha
 
 ## License
 
-This project is made available under the MIT licence.  Use it freely in your own applications.
+Original work by cyy1133 is available under the [MIT + No Capture License (MITNC-1.1)](LICENSE).
+Previously distributed copies and third-party components retain their original terms.
